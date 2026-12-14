@@ -1,0 +1,73 @@
+{
+  "name": "雾港信使",
+  "colors": {
+    "hair": "8d655f",
+    "eyes": "248887",
+    "skin": "ffe4d3",
+    "coat": "25505f",
+    "lining": "f2ead9",
+    "accent": "e77c49",
+    "metal": "f7cd7e",
+    "legs": "283249",
+    "boots": "553b43"
+  },
+  "hair": "bob",
+  "outfit": "coat",
+  "glasses": false,
+  "blush": true,
+  "face": {
+    "eye_scale": 1.0,
+    "brow_degrees": 2.5,
+    "mouth_scale": 1.0
+  },
+  "clear": [],
+  "textures": {},
+  "parts": [
+    {
+      "bone": "Hair",
+      "center": [
+        -4.1,
+        36.65,
+        -4.09
+      ],
+      "size": [
+        1.42,
+        0.31,
+        0.22
+      ],
+      "color": "metal",
+      "rotate": 18
+    },
+    {
+      "bone": "Hair",
+      "center": [
+        -4.18,
+        37.2,
+        -4.09
+      ],
+      "size": [
+        1.2,
+        0.23,
+        0.23
+      ],
+      "color": "accent",
+      "rotate": 18
+    },
+    {
+      "bone": "UpperBody",
+      "center": [
+        1.89,
+        27.6,
+        -2.35
+      ],
+      "size": [
+        0.76,
+        0.76,
+        0.18
+      ],
+      "color": "metal",
+      "rotate": 45
+    }
+  ],
+  "overrides": {}
+}

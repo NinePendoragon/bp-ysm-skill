@@ -1,0 +1,86 @@
+{
+  "name": "星夜",
+  "colors": {
+    "hair": "82bed0",
+    "eyes": "6767d3",
+    "skin": "dfab87",
+    "coat": "424373",
+    "lining": "f2ead9",
+    "accent": "f8a8b1",
+    "metal": "f7cd7e",
+    "legs": "dcdcec",
+    "boots": "553b43"
+  },
+  "hair": "twin",
+  "outfit": "skirt",
+  "glasses": true,
+  "blush": false,
+  "face": {
+    "eye_scale": 0.89,
+    "brow_degrees": 5,
+    "mouth_scale": 0.8
+  },
+  "clear": [],
+  "textures": {},
+  "parts": [
+    {
+      "bone": "Hair",
+      "center": [
+        0,
+        40.44,
+        0
+      ],
+      "size": [
+        10,
+        0.6,
+        9
+      ],
+      "color": "coat"
+    },
+    {
+      "bone": "Hair",
+      "center": [
+        0,
+        41.29,
+        0
+      ],
+      "size": [
+        7.1,
+        1.55,
+        6.95
+      ],
+      "color": "coat"
+    },
+    {
+      "bone": "Hair",
+      "center": [
+        0,
+        41.06,
+        0
+      ],
+      "size": [
+        7.27,
+        0.53,
+        7.03
+      ],
+      "color": "accent"
+    },
+    {
+      "bone": "Star",
+      "parent": "Hair",
+      "center": [
+        2.62,
+        41,
+        -3.62
+      ],
+      "size": [
+        1.02,
+        1.02,
+        0.35
+      ],
+      "color": "metal",
+      "rotate": 45
+    }
+  ],
+  "overrides": {}
+}
