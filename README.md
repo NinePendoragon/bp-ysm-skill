@@ -1,14 +1,16 @@
 # BP → YSM · 蓝色协议角色建模 Skill
 
-把自己的蓝色协议角色交给能看图、编辑文件和运行 Python 的 AI，制作 Minecraft **Yes Steve Model** 方块角色。可以从 [BP Character Studio](https://github.com/NinePendoragon/BP-Character-Studio) 导出的 Blender 工程开始，也可以直接给 AI 角色截图。
+把自己的蓝色协议角色交给能看图、编辑文件和运行 Python 的 AI，制作 Minecraft **Yes Steve Model** 方块角色。可以从 Blender 工程开始，也可以直接给 AI 角色截图。
 
-[下载 Skill 压缩包](https://github.com/NinePendoragon/bp-ysm-skill/releases/latest/download/bp-ysm.zip) · [查看工作流程](skills/bp-ysm/SKILL.md) · [角色配置与坐标](skills/bp-ysm/references/model.md) · [反馈问题](https://github.com/NinePendoragon/bp-ysm-skill/issues)
+[下载 Skill 压缩包](https://github.com/NinePendoragon/bp-ysm-skill/releases/latest/download/bp-ysm.zip) · [Blender 角色导出器](https://github.com/NinePendoragon/BP-Character-Studio) · [查看工作流程](skills/bp-ysm/SKILL.md) · [角色配置与坐标](skills/bp-ysm/references/model.md) · [反馈问题](https://github.com/NinePendoragon/bp-ysm-skill/issues)
 
 ![同一骨架下的两套示例角色，分别展示正面、斜侧和背面](examples/preview.png)
 
 图中是两套手工编写配置的示例。[雾港信使](skills/bp-ysm/assets/starter.json) 用短发、长外套和发卡，[星夜](examples/night.json) 用双马尾、短裙、眼镜和帽子。它们共用一套基准身高。玩家自己的发型、服装、饰品和妆容需要 AI 根据参考图重新设计。
 
 ## 最快开始
+
+**手里只有蓝色协议角色存档？** 在 Windows 上用 [BP Character Studio](https://github.com/NinePendoragon/BP-Character-Studio) 读取本地存档和游戏资源，选中角色，导出 `.blend` 文件。接下来把这个文件交给 AI。已有工程或截图的玩家可以跳过这一步。
 
 1. 下载上方的 `bp-ysm.zip`，解压得到 `bp-ysm` 文件夹。使用 Codex 时，把整个文件夹放进 `~/.codex/skills/`，Windows 用户可放进 `%USERPROFILE%\.codex\skills\`。重新打开会话。其他支持 Skill 的工具可按各自方式导入。
 2. 准备自己的 `.blend`，或正面、侧面、背面和面部近照。准备 Python 3.10 或更高版本。只有从工程渲染参考图时才需要 Blender。
@@ -79,4 +81,12 @@ python tests/smoke.py
 
 第二条命令需要完整源码仓库。测试包含两个示例、中文路径、版本保留、贴图替换和手部附件。检查脚本核对骨架、UV、贴图、工程与压缩包。当前已做文件校验和浏览器预览，尚未在 Minecraft 中实测。
 
-玩家可下载并在本地使用这套工具制作自己的角色。仓库不含游戏资产、玩家存档、私人工程或酒狐源文件。酒狐参考来源、作者、许可及改动见[署名说明](skills/bp-ysm/references/credits.md)。本项目为玩家制作的非官方工具。
+玩家可下载并在本地使用这套工具制作自己的角色。仓库不含游戏资产、玩家存档、私人工程或酒狐源文件。本项目为玩家制作的非官方工具。
+
+## 致谢
+
+感谢 [TartaricAcid 和酒狐模型项目的创作者们](https://github.com/TartaricAcid/WineFoxModel) 分享模型和动画。我们参考「魔法酒狐」人形的身高、肩角和关节位置来确定角色比例。提供本地酒狐工程后，还可以在自己的角色上预览酒狐的走路、跳跃、空手攻击和抖耳动作。
+
+特别感谢 **完美冻结** 的模型原作、**星屑海螺** 的动画原作，以及 **星海ELIYA** 对魔法酒狐模型和材质的修改、**伊蕾娜教代行教皇** 制作的帽子模型。
+
+酒狐相关的参考数据与改编部分遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)。详见[署名与改动说明](skills/bp-ysm/references/credits.md)及[酒狐项目的附加条款](https://github.com/TartaricAcid/WineFoxModel#额外条款)。
